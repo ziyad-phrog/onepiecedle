@@ -1,0 +1,502 @@
+[
+  {
+    "name": "Luffy",
+    "crew": "Straw Hats",
+    "devil_fruit": "Paramecia",
+    "bounty": 3000000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 174,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Zoro",
+    "crew": "Straw Hats",
+    "devil_fruit": null,
+    "bounty": 1111000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 181,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Nami",
+    "crew": "Straw Hats",
+    "devil_fruit": null,
+    "bounty": 366000000,
+    "haki": [],
+    "gender": "Female",
+    "height": 170,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Usopp",
+    "crew": "Straw Hats",
+    "devil_fruit": null,
+    "bounty": 500000000,
+    "haki": ["observation"],
+    "gender": "Male",
+    "height": 176,
+    "first_arc": "Syrup Village"
+  },
+  {
+    "name": "Sanji",
+    "crew": "Straw Hats",
+    "devil_fruit": null,
+    "bounty": 1032000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 180,
+    "first_arc": "Baratie"
+  },
+  {
+    "name": "Chopper",
+    "crew": "Straw Hats",
+    "devil_fruit": "Zoan",
+    "bounty": 1000,
+    "haki": [],
+    "gender": "Male",
+    "height": 90,
+    "first_arc": "Drum Island"
+  },
+  {
+    "name": "Robin",
+    "crew": "Straw Hats",
+    "devil_fruit": "Paramecia",
+    "bounty": 930000000,
+    "haki": ["armament"],
+    "gender": "Female",
+    "height": 188,
+    "first_arc": "Alabasta"
+  },
+  {
+    "name": "Franky",
+    "crew": "Straw Hats",
+    "devil_fruit": null,
+    "bounty": 394000000,
+    "haki": [],
+    "gender": "Male",
+    "height": 240,
+    "first_arc": "Water 7"
+  },
+  {
+    "name": "Brook",
+    "crew": "Straw Hats",
+    "devil_fruit": "Paramecia",
+    "bounty": 383000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 277,
+    "first_arc": "Thriller Bark"
+  },
+  {
+    "name": "Jinbe",
+    "crew": "Straw Hats",
+    "devil_fruit": null,
+    "bounty": 1100000000,
+    "haki": ["armament", "observation"],
+    "gender": "Male",
+    "height": 301,
+    "first_arc": "Impel Down"
+  },
+  {
+    "name": "Shanks",
+    "crew": "Red Hair Pirates",
+    "devil_fruit": null,
+    "bounty": 4048900000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 199,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Law",
+    "crew": "Heart Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 3000000000,
+    "haki": ["armament", "observation"],
+    "gender": "Male",
+    "height": 191,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Ace",
+    "crew": "Whitebeard Pirates",
+    "devil_fruit": "Logia",
+    "bounty": 550000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 185,
+    "first_arc": "Alabasta"
+  },
+  {
+    "name": "Whitebeard",
+    "crew": "Whitebeard Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 5046000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 666,
+    "first_arc": "Marineford"
+  },
+  {
+    "name": "Kaido",
+    "crew": "Beasts Pirates",
+    "devil_fruit": "Zoan",
+    "bounty": 4611100000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 710,
+    "first_arc": "Wano"
+  },
+  {
+    "name": "Big Mom",
+    "crew": "Big Mom Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 4388000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Female",
+    "height": 880,
+    "first_arc": "Whole Cake Island"
+  },
+  {
+    "name": "Blackbeard",
+    "crew": "Blackbeard Pirates",
+    "devil_fruit": "Logia",
+    "bounty": 3996000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 344,
+    "first_arc": "Jaya"
+  },
+  {
+    "name": "Mihawk",
+    "crew": "Seven Warlords",
+    "devil_fruit": null,
+    "bounty": 3590000000,
+    "haki": ["armament", "observation"],
+    "gender": "Male",
+    "height": 198,
+    "first_arc": "Baratie"
+  },
+  {
+    "name": "Hancock",
+    "crew": "Seven Warlords",
+    "devil_fruit": "Paramecia",
+    "bounty": 1659000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Female",
+    "height": 191,
+    "first_arc": "Amazon Lily"
+  },
+  {
+    "name": "Crocodile",
+    "crew": "Seven Warlords",
+    "devil_fruit": "Logia",
+    "bounty": 1965000000,
+    "haki": [],
+    "gender": "Male",
+    "height": 253,
+    "first_arc": "Alabasta"
+  },
+  {
+    "name": "Doflamingo",
+    "crew": "Seven Warlords",
+    "devil_fruit": "Paramecia",
+    "bounty": 340000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 305,
+    "first_arc": "Jaya"
+  },
+  {
+    "name": "Kuma",
+    "crew": "Seven Warlords",
+    "devil_fruit": "Paramecia",
+    "bounty": 296000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 689,
+    "first_arc": "Thriller Bark"
+  },
+  {
+    "name": "Moria",
+    "crew": "Seven Warlords",
+    "devil_fruit": "Paramecia",
+    "bounty": 320000000,
+    "haki": [],
+    "gender": "Male",
+    "height": 692,
+    "first_arc": "Thriller Bark"
+  },
+  {
+    "name": "Buggy",
+    "crew": "Buggy Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 3189000000,
+    "haki": [],
+    "gender": "Male",
+    "height": 192,
+    "first_arc": "Orange Town"
+  },
+  {
+    "name": "Garp",
+    "crew": "Marines",
+    "devil_fruit": null,
+    "bounty": 0,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 287,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Sengoku",
+    "crew": "Marines",
+    "devil_fruit": "Zoan",
+    "bounty": 0,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 278,
+    "first_arc": "Marineford"
+  },
+  {
+    "name": "Akainu",
+    "crew": "Marines",
+    "devil_fruit": "Logia",
+    "bounty": 0,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 306,
+    "first_arc": "Marineford"
+  },
+  {
+    "name": "Aokiji",
+    "crew": "Marines",
+    "devil_fruit": "Logia",
+    "bounty": 0,
+    "haki": ["armament", "observation"],
+    "gender": "Male",
+    "height": 298,
+    "first_arc": "Long Ring Long Land"
+  },
+  {
+    "name": "Kizaru",
+    "crew": "Marines",
+    "devil_fruit": "Logia",
+    "bounty": 0,
+    "haki": ["armament", "observation"],
+    "gender": "Male",
+    "height": 302,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Smoker",
+    "crew": "Marines",
+    "devil_fruit": "Logia",
+    "bounty": 0,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 209,
+    "first_arc": "Loguetown"
+  },
+  {
+    "name": "Tashigi",
+    "crew": "Marines",
+    "devil_fruit": null,
+    "bounty": 0,
+    "haki": ["armament"],
+    "gender": "Female",
+    "height": 170,
+    "first_arc": "Loguetown"
+  },
+  {
+    "name": "Coby",
+    "crew": "Marines",
+    "devil_fruit": null,
+    "bounty": 0,
+    "haki": ["armament", "observation"],
+    "gender": "Male",
+    "height": 172,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Kid",
+    "crew": "Kid Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 3000000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 205,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Killer",
+    "crew": "Kid Pirates",
+    "devil_fruit": null,
+    "bounty": 200000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 195,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Dragon",
+    "crew": "Revolutionary Army",
+    "devil_fruit": null,
+    "bounty": 0,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 256,
+    "first_arc": "Loguetown"
+  },
+  {
+    "name": "Sabo",
+    "crew": "Revolutionary Army",
+    "devil_fruit": "Logia",
+    "bounty": 602000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 187,
+    "first_arc": "Dressrosa"
+  },
+  {
+    "name": "Ivankov",
+    "crew": "Revolutionary Army",
+    "devil_fruit": "Paramecia",
+    "bounty": 0,
+    "haki": [],
+    "gender": "Male",
+    "height": 590,
+    "first_arc": "Impel Down"
+  },
+  {
+    "name": "Katakuri",
+    "crew": "Big Mom Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 1057000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 509,
+    "first_arc": "Whole Cake Island"
+  },
+  {
+    "name": "Perospero",
+    "crew": "Big Mom Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 700000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 380,
+    "first_arc": "Whole Cake Island"
+  },
+  {
+    "name": "Jack",
+    "crew": "Beasts Pirates",
+    "devil_fruit": "Zoan",
+    "bounty": 1000000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 330,
+    "first_arc": "Zou"
+  },
+  {
+    "name": "Queen",
+    "crew": "Beasts Pirates",
+    "devil_fruit": "Zoan",
+    "bounty": 1320000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 612,
+    "first_arc": "Wano"
+  },
+  {
+    "name": "King",
+    "crew": "Beasts Pirates",
+    "devil_fruit": "Zoan",
+    "bounty": 1390000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 613,
+    "first_arc": "Wano"
+  },
+  {
+    "name": "Yamato",
+    "crew": "Beasts Pirates",
+    "devil_fruit": "Zoan",
+    "bounty": 1000000000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Female",
+    "height": 263,
+    "first_arc": "Wano"
+  },
+  {
+    "name": "Rayleigh",
+    "crew": "Roger Pirates",
+    "devil_fruit": null,
+    "bounty": 0,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 188,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Roger",
+    "crew": "Roger Pirates",
+    "devil_fruit": null,
+    "bounty": 5564800000,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 274,
+    "first_arc": "Romance Dawn"
+  },
+  {
+    "name": "Oden",
+    "crew": "Roger Pirates",
+    "devil_fruit": null,
+    "bounty": 0,
+    "haki": ["armament", "observation", "conquerors"],
+    "gender": "Male",
+    "height": 382,
+    "first_arc": "Wano"
+  },
+  {
+    "name": "Apoo",
+    "crew": "On Air Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 350000000,
+    "haki": [],
+    "gender": "Male",
+    "height": 258,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Hawkins",
+    "crew": "Hawkins Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 320000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 210,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Drake",
+    "crew": "Beasts Pirates",
+    "devil_fruit": "Zoan",
+    "bounty": 222000000,
+    "haki": ["armament"],
+    "gender": "Male",
+    "height": 233,
+    "first_arc": "Sabaody Archipelago"
+  },
+  {
+    "name": "Bonney",
+    "crew": "Bonney Pirates",
+    "devil_fruit": "Paramecia",
+    "bounty": 320000000,
+    "haki": [],
+    "gender": "Female",
+    "height": 174,
+    "first_arc": "Sabaody Archipelago"
+  }
+]
